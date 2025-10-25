@@ -1,0 +1,51 @@
+body {
+  background: linear-gradient(to right, #fceabb, #f8b500);
+  font-family: 'Quicksand', sans-serif;
+  color: #333;
+}
+
+.text-gradient {
+  background: linear-gradient(to right, #ff6a00, #ee0979);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: bold;
+}
+
+table th {
+  background-color: #ffdcde;
+  text-align: center;
+}
+
+table td {
+  text-align: center;
+  vertical-align: middle;
+}
+
+input[type="checkbox"] {
+  transform: scale(1.2);
+  accent-color: #0d6efd;
+}
+
+.progress {
+  background-color: #e9ecef;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.progress-bar {
+  font-weight: bold;
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0% { opacity: 1; }
+  50% { opacity: 0.6; }
+  100% { opacity: 1; }
+}
+
+canvas {
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  padding: 10px;
+}
